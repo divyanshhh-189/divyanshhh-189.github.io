@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <title>Divyansh Sharma | Portfolio</title>
+<meta name="description" content="B.Tech CSE student at BIT Mesra, Jaipur. I build AI-powered web apps and 3D games that run right in the browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Divyansh Sharma | Portfolio">
+<meta property="og:description" content="B.Tech CSE student at BIT Mesra, Jaipur. I build AI-powered web apps and 3D games that run right in the browser.">
+<meta property="og:url" content="https://divyanshhh-189.github.io/">
+<meta property="og:image" content="https://divyanshhh-189.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;900&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -20,9 +29,9 @@ nav a{color:var(--ink);text-decoration:none;font:600 14px Manrope;padding:7px 16
 nav a:hover,nav a:focus-visible{background:var(--y);color:var(--dk)}
 section{padding:120px 6vw 50px;max-width:1180px;margin:auto}
 h1,h2,h3{font-family:Unbounded,sans-serif;margin:0}
-h1{font-weight:900;font-size:clamp(32px,6vw,80px);line-height:1.05;text-shadow:5px 5px 0 var(--p);overflow-wrap:anywhere}
+h1{font-weight:900;font-size:clamp(38px,9vw,124px);line-height:1.05;text-shadow:5px 5px 0 var(--p);overflow-wrap:anywhere}
 h2{font-weight:900;font-size:clamp(26px,5vw,60px);margin-bottom:30px;display:inline-block;background:var(--y);color:var(--dk);padding:6px 18px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transform:rotate(-1.5deg)}
-.hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.hero{min-height:100vh;min-height:100svh;display:grid;align-items:center}
 .role{font:600 clamp(17px,2.2vw,24px) Manrope;margin:16px 0;min-height:1.6em;color:var(--p)}
 .role i{border-right:3px solid var(--r);margin-left:2px;animation:bl 1s infinite}@keyframes bl{50%{border-color:transparent}}
 .btn{display:inline-block;padding:12px 24px;border:3px solid var(--ink);color:var(--ink);background:var(--card);text-decoration:none;border-radius:14px;margin:10px 12px 0 0;box-shadow:4px 4px 0 var(--ink);transition:.15s;cursor:pointer;font:600 16px Manrope;touch-action:manipulation}
@@ -36,7 +45,6 @@ h2{font-weight:900;font-size:clamp(26px,5vw,60px);margin-bottom:30px;display:inl
 .slot video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
 .rp{position:absolute;top:8px;right:8px;z-index:3;font:600 12px Manrope;padding:5px 12px;border:2px solid var(--ink);border-radius:99px;background:var(--y);color:var(--dk);cursor:pointer;opacity:.92;touch-action:manipulation}
 .rp:hover{opacity:1}
-.avatar{aspect-ratio:4/5;border-radius:28px;transform:rotate(-4deg);box-shadow:12px 12px 0 var(--p);transition:.3s;width:100%}.avatar:hover{transform:rotate(0)}
 .card{background:var(--card);border:3px solid var(--ink);border-radius:22px;padding:26px;box-shadow:8px 8px 0 var(--ink);transition:.2s}
 .card:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
 .card h3{font-size:19px;margin-bottom:10px}.card p{margin:6px 0}
@@ -47,10 +55,8 @@ h2{font-weight:900;font-size:clamp(26px,5vw,60px);margin-bottom:30px;display:inl
 .mq{overflow:hidden;background:var(--y);color:var(--dk);border-block:3px solid var(--ink);transform:rotate(-2deg);margin:30px -4vw;position:relative;z-index:2}
 .mq div{display:flex;width:max-content;font:900 clamp(18px,3.5vw,34px) Unbounded;padding:10px 0;animation:mq 22s linear infinite}.mq span{padding-right:30px;white-space:nowrap}
 @keyframes mq{to{transform:translateX(-50%)}}
-.proj{padding:0;overflow:hidden;margin-bottom:44px}
-.proj .slot{aspect-ratio:16/9;width:100%;border-radius:0;border-width:0 0 3px 0;border-style:solid;border-color:var(--ink);font-size:18px}
-.proj .slot.has{background-size:contain;background-color:#000}
-.proj>div:last-child{padding:28px 32px}.proj ul{padding-left:20px}
+.projs{display:grid;gap:34px;grid-template-columns:repeat(2,1fr)}.proj{padding:28px 32px;display:flex;flex-direction:column}.proj:last-child:nth-child(odd){grid-column:1/-1}
+.proj ul{padding-left:20px;margin:12px 0}.proj .pn{align-self:flex-start}.proj .chips{margin-top:auto;padding-top:14px}.links{margin-top:6px}
 .pn{display:inline-block;background:var(--r);color:var(--dk);font:600 12px Manrope;letter-spacing:.1em;text-transform:uppercase;padding:3px 12px;border:2px solid var(--ink);border-radius:99px;margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .chips span{padding:5px 16px;border:2px solid var(--ink);border-radius:99px;font-weight:600;font-size:15px;background:var(--bg)}
@@ -71,18 +77,17 @@ h2{font-weight:900;font-size:clamp(26px,5vw,60px);margin-bottom:30px;display:inl
 footer{text-align:center;padding:40px 4vw 60px;position:relative;z-index:2;font-weight:600}
 .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:9;max-width:92vw;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:14px;font:600 14px Manrope;opacity:0;pointer-events:none;transition:.3s}
 .toast.on{opacity:1}
-@media(min-width:1400px){section{max-width:1320px}h1{font-size:88px}}
+@media(min-width:1400px){section{max-width:1320px}}
 @media(max-width:1000px){.about{grid-template-columns:1fr 1fr}.about>:nth-child(3){grid-column:1/-1}}
 @media(max-width:800px){
  body{font-size:16px}
  section{padding:96px 5vw 30px}
- .hero,.about{grid-template-columns:1fr}.hero{min-height:auto;padding-top:110px;gap:34px}
- .avatar{max-width:260px;margin:0 auto;box-shadow:8px 8px 0 var(--p)}
+ .about{grid-template-columns:1fr}.hero{min-height:88svh;padding-top:110px}
  .about>*{transform:none!important}.about>:nth-child(3){grid-column:auto}
  nav{box-shadow:3px 3px 0 var(--ink)}nav a{font-size:13px;padding:7px 12px}
  .card{padding:20px;box-shadow:5px 5px 0 var(--ink)}.card:hover{transform:none;box-shadow:5px 5px 0 var(--ink)}
  h2{box-shadow:4px 4px 0 var(--ink);padding:4px 14px;margin-bottom:22px}
- .proj>div:last-child{padding:20px}.proj{margin-bottom:30px}
+ .projs{grid-template-columns:minmax(0,1fr);gap:26px}.proj{padding:20px}
  .btn{padding:11px 20px;margin:10px 10px 0 0}
  .stage{height:420px}.ring{width:270px;height:330px;margin:-165px 0 0 -135px}
  #g2{height:320px}#g2 .ring{width:290px;height:205px;margin:-102px 0 0 -145px}
@@ -90,7 +95,7 @@ footer{text-align:center;padding:40px 4vw 60px;position:relative;z-index:2;font-
  .big{box-shadow:6px 6px 0 var(--ink);border-radius:22px}
  .soc{width:52px;height:52px}
 }
-@media(max-width:380px){nav a{padding:7px 9px;font-size:12px}.avatar{max-width:220px}}
+@media(max-width:380px){nav a{padding:7px 9px;font-size:12px}}
 @media(max-height:480px) and (orientation:landscape){.hero{min-height:auto;padding-top:90px}.stage{height:340px}}
 @media(hover:none){.btn:hover{transform:none;box-shadow:4px 4px 0 var(--ink)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -101,8 +106,6 @@ footer{text-align:center;padding:40px 4vw 60px;position:relative;z-index:2;font-
 <nav><a href="#top">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#gallery">Gallery</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav>
 <main>
 <section class="hero" id="top">
- <!-- IMAGE: click the frame to add your photo (saved automatically) -->
- <label class="slot avatar" data-k="avatar"><input type="file" accept="image/*"><span>Click to add<br>your photo</span></label>
  <div>
   <p style="font-weight:600;margin:0 0 10px">Hi, I’m</p>
   <h1>DIVYANSH<br>SHARMA</h1>
@@ -128,19 +131,38 @@ footer{text-align:center;padding:40px 4vw 60px;position:relative;z-index:2;font-
 
 <section id="projects" class="rev">
  <h2>Projects</h2>
+ <div class="projs">
  <div class="card proj">
-  <label class="slot" data-k="proj1"><input type="file" accept="video/*,image/*"><span>Click to add your project video</span></label>
-  <div><span class="pn">Browser-based dice game</span><h3>7 Up 7 Down</h3>
+  <span class="pn">Browser-based dice game</span><h3>7 Up 7 Down</h3>
    <p>Place a bet, roll the dice and follow the round result, all in the browser, in a dark navy and cyan interface.</p>
    <ul><li>Login and registration with a player profile and dashboard.</li><li>Virtual wallet with a live balance.</li><li>Recent rounds history, labelled #1, #2 and so on.</li><li>The page scrolls smoothly to the dice when a roll starts.</li></ul>
-   <div class="chips"><span>Next.js</span><span>Dice game</span><span>Wallet system</span><span>Auth</span></div></div>
+   <div class="chips"><span>Next.js</span><span>Dice game</span><span>Wallet system</span><span>Auth</span></div>
  </div>
  <div class="card proj">
-  <label class="slot" data-k="proj2"><input type="file" accept="video/*,image/*"><span>Click to add your gameplay video</span></label>
-  <div><span class="pn">Dec 2026 · 3D browser game</span><h3>Hack-The-MainFrame</h3>
+  <span class="pn">Dec 2026 · 3D browser game</span><h3>Hack-The-MainFrame</h3>
    <p>A cyberpunk hacking game in 3D, played entirely in the browser. Solve mouse-driven puzzles, evade the SENTINEL AI drone and reach the central mainframe.</p>
    <ul><li>5 themed levels: Digital Gateway to The Mainframe.</li><li>First- and third-person camera, toggled with V.</li><li>SENTINEL enemy runs a 4-state FSM: patrol, detect, chase, attack.</li><li>Trace meter, XP, credits and data fragments.</li><li>Procedural synth audio via the Web Audio API, no audio files.</li><li>Graphics presets from Low to Ultra.</li></ul>
-   <div class="chips"><span>Next.js</span><span>React Three Fiber</span><span>Three.js</span><span>TypeScript</span><span>Zustand</span><span>Tailwind</span></div></div>
+   <div class="chips"><span>Next.js</span><span>React Three Fiber</span><span>Three.js</span><span>TypeScript</span><span>Zustand</span><span>Tailwind</span></div>
+ </div>
+ <div class="card proj">
+  <span class="pn">Private invoicing web app</span><h3>Invoice Follow-Up</h3>
+   <p>Track invoices, see which ones need attention and prepare a polite reminder. There is no server: records stay encrypted on your own device.</p>
+   <ul><li>Records encrypted in the browser with a key made from your passphrase.</li><li>GST invoices, UPI payment codes and part payments.</li><li>Reminders in English, Hindi or your own templates.</li><li>Excel and CSV import, and it works offline after one visit.</li></ul>
+   <div class="chips"><span>React</span><span>TypeScript</span><span>Vite</span><span>Web Crypto</span><span>IndexedDB</span></div>
+   <div class="links"><a class="btn f" href="https://invoice-follow-up-topaz.vercel.app" target="_blank" rel="noopener">Open app</a><a class="btn" href="https://github.com/divyanshhh-189/invoice-follow-up" target="_blank" rel="noopener">Code</a></div>
+ </div>
+ <div class="card proj">
+  <span class="pn">WhatsApp customer outreach</span><h3>MeetLoop</h3>
+   <p>Upload an Excel sheet of customers, see them ranked by priority, message them on WhatsApp and turn their replies into confirmed meetings.</p>
+   <ul><li>Priority score for every customer in the sheet.</li><li>Reads replies in English and Hinglish, with Claude or a built-in reader.</li><li>Practice mode to try the whole flow without sending anything.</li><li>Daily backups and notifications on each device.</li></ul>
+   <div class="chips"><span>Next.js</span><span>TypeScript</span><span>Postgres</span><span>Drizzle</span><span>WhatsApp API</span><span>Claude API</span></div>
+ </div>
+ <div class="card proj">
+  <span class="pn">AI workflow demo</span><h3>Aster Lending Operations</h3>
+   <p>A full-stack loan workflow, from application and document upload to human review and audit, with an AI agent that helps and people who make every decision.</p>
+   <ul><li>Aster Agent turns a plain-language request into a draft application to review.</li><li>Reviewer case room with source evidence, corrections and second-person review for flagged cases.</li><li>Separate roles for applicant, reviewer, auditor and administrator.</li><li>Live updates between open sessions, and a full audit trail.</li></ul>
+   <div class="chips"><span>Next.js</span><span>TypeScript</span><span>SQLite</span><span>Tailwind</span><span>Zod</span><span>OpenAI API</span></div>
+ </div>
  </div>
 </section>
 
@@ -260,7 +282,7 @@ let mx=0,my=0;addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=
  for(let i=0;i<N;i++){const g=G[i%6](),m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:cols[i%4],flatShading:true,roughness:.6}));
   m.add(new THREE.LineSegments(new THREE.EdgesGeometry(g),new THREE.LineBasicMaterial({color:0x15121f})));
   m.position.set(0,4-Math.random()*38,(Math.random()-.5)*8);
-  m.userData={s:.3+Math.random()*.6,b:m.position.y,xf:(i%2?1:-1)*(.55+Math.random()*.6)};m.scale.setScalar((.7+Math.random()*.9)*(small?.8:1));S.add(m);M.push(m)}
+  m.userData={s:.3+Math.random()*.6,b:m.position.y,xf:innerWidth<1100?(i%2?1:-1)*(1+Math.random()*.25):i%2?.6+Math.random()*.55:-(.92+Math.random()*.25)};m.scale.setScalar((.7+Math.random()*.9)*(small?.8:1));S.add(m);M.push(m)}
  const rs=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();
   const half=7.3*C.aspect;M.forEach(m=>m.position.x=m.userData.xf*half)};rs();addEventListener('resize',rs);
  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0,pr=0;
